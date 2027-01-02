@@ -5261,3 +5261,5 @@ timestamp_utc,name,url,expected_status,actual_status,latency_ms,is_up,error
 2027-01-01T22:15:28.134233+00:00,Github,http://github.com/,200,200,516,1,
 2027-01-02T02:46:58.980062+00:00,Google,https://google.com,200,200,108,1,
 2027-01-02T02:46:59.039196+00:00,Github,http://github.com/,200,200,59,1,
+2027-01-02T09:45:51.653542+00:00,Google,https://google.com,200,200,129,1,
+2027-01-02T09:45:51.826465+00:00,Github,http://github.com/,200,200,172,1,
